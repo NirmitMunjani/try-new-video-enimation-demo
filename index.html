@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><script src="./wedding-link.config.js"></script><script src="./wedding-link.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wedding Invitation</title>
+<meta name="description" content="We are getting married in Shillong, Meghalaya. Scroll through our film, see the four celebrations and send your RSVP.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14110e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="We are getting married">
+<meta property="og:description" content="Shillong, Meghalaya. Haldi, Mehendi, Sangeet and the Wedding: we would love you there.">
+<meta property="og:image" content="img/share.jpg">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#details">Skip the film and go to the wedding details</a>
+
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <p class="loader-mark">R <span>&amp;</span> K</p>
+  <p class="loader-label" id="loader-label">Preparing our film…</p>
+  <div class="loader-track" aria-hidden="true"><span id="loader-fill"></span></div>
+  <p class="loader-pct" id="loader-pct" aria-hidden="true">0%</p>
+</div>
+
+<header class="topbar">
+  <a class="topbar-mark" href="#top" aria-label="Back to the start of the film">R<span>&amp;</span>K</a>
+  <nav class="topbar-links" aria-label="Wedding">
+    <a href="#events">Celebrations</a>
+    <a href="#venue">Venue</a>
+    <a class="topbar-rsvp" href="#rsvp">RSVP</a>
+  </nav>
+</header>
+
+<section class="film" id="top" aria-label="Our film: scroll to play it">
+  <div class="film-stage" id="film-stage">
+    <canvas class="film-canvas" id="film-canvas" role="img" aria-label="Rohan and Kavya in the hills of Meghalaya: hands meeting by a waterfall, walking through grassland and trees, running hand in hand and holding each other close"></canvas>
+    <div class="film-shade" aria-hidden="true"></div>
+
+    <div class="chapters">
+      <article class="chapter pos-top is-opening" data-from="0" data-to="5.3">
+        <p class="eyebrow">With the blessings of our families</p>
+        <h1 class="names">Rohan <em>&amp;</em> Kavya</h1>
+        <p class="lede">are getting married</p>
+        <p class="when">22 — 24 January 2027 <span>Shillong · Meghalaya</span></p>
+      </article>
+
+      <article class="chapter pos-left" data-from="5.6" data-to="8.6">
+        <p class="eyebrow">Our story</p>
+        <h2>Somewhere between<br><em>the hills and the clouds,</em></h2>
+        <p class="lede">we found home in each other.</p>
+      </article>
+
+      <article class="chapter pos-left event-chapter" data-from="8.8" data-to="12.3" style="--accent:#e9b93c">
+        <p class="eyebrow">Celebration 1 of 4</p>
+        <h2>Haldi</h2>
+        <p class="meta">Friday, 22 January · 10:00 am</p>
+        <p class="meta">Garden Lawn · The Cloudrest Retreat</p>
+        <p class="dress"><i aria-hidden="true"></i>Wear shades of yellow</p>
+      </article>
+
+      <article class="chapter pos-bottom" data-from="12.5" data-to="17.2">
+        <h2>Every ordinary day with you<br><em>feels like a celebration.</em></h2>
+      </article>
+
+      <article class="chapter pos-right event-chapter" data-from="18.5" data-to="22" style="--accent:#8fb04a">
+        <p class="eyebrow">Celebration 2 of 4</p>
+        <h2>Mehendi</h2>
+        <p class="meta">Friday, 22 January · 4:00 pm</p>
+        <p class="meta">The Courtyard · The Cloudrest Retreat</p>
+        <p class="dress"><i aria-hidden="true"></i>Wear greens and florals</p>
+      </article>
+
+      <article class="chapter pos-right" data-from="22.2" data-to="24">
+        <p class="eyebrow">Save the date</p>
+        <h2 class="big-date">24 · 01 · 2027</h2>
+        <p class="lede">the day we say “forever”</p>
+      </article>
+
+      <article class="chapter pos-right event-chapter" data-from="26.5" data-to="29.5" style="--accent:#d86b8f">
+        <p class="eyebrow">Celebration 3 of 4</p>
+        <h2>Sangeet</h2>
+        <p class="meta">Saturday, 23 January · 7:00 pm</p>
+        <p class="meta">The Cloud Ballroom · The Cloudrest Retreat</p>
+        <p class="dress"><i aria-hidden="true"></i>Wear Indo-western glam</p>
+      </article>
+
+      <article class="chapter pos-left" data-from="29.7" data-to="32.8">
+        <h2>Two families.<br><em>One beautiful beginning.</em></h2>
+      </article>
+
+      <article class="chapter pos-right event-chapter" data-from="33" data-to="37.5" style="--accent:#e0563f">
+        <p class="eyebrow">Celebration 4 of 4</p>
+        <h2>The Wedding</h2>
+        <p class="meta">Sunday, 24 January · 6:30 pm</p>
+        <p class="meta">Lakeside Mandap · The Cloudrest Retreat</p>
+        <p class="dress"><i aria-hidden="true"></i>Wear traditional finery</p>
+      </article>
+
+      <article class="chapter pos-left" data-from="37.7" data-to="42.4">
+        <h2>With your blessings,<br><em>forever begins.</em></h2>
+      </article>
+
+      <article class="chapter pos-center is-final" data-from="42.6" data-to="999">
+        <p class="eyebrow">Will you be there?</p>
+        <h2>Come celebrate<br><em>with us.</em></h2>
+        <div class="chapter-actions">
+          <a class="btn btn-gold" href="#rsvp">RSVP now</a>
+          <a class="btn btn-ghost" href="#details">All the details <span aria-hidden="true">↓</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="film-ui">
+      <p class="scroll-hint" id="scroll-hint"><span class="scroll-hint-text">Scroll to play our story</span> <span class="scroll-hint-arrow" aria-hidden="true">↓</span></p>
+      <p class="film-status" id="film-status" aria-live="polite"></p>
+      <div class="film-progress" aria-hidden="true"><span id="film-progress"></span></div>
+    </div>
+  </div>
+</section>
+
+<main class="details" id="details">
+  <section class="invite" aria-labelledby="invite-title">
+    <p class="blessing">॥ Shri Ganeshaya Namah ॥</p>
+    <p class="families">Mrs. Sunita &amp; Mr. Vikram Kapoor <span>and</span> Mrs. Anjali &amp; Mr. Sanjay Mehra</p>
+    <p class="request">request the pleasure of your company at the wedding of</p>
+    <h2 class="invite-names" id="invite-title">Rohan <span>&amp;</span> Kavya</h2>
+    <p class="request">son of the Kapoors · daughter of the Mehras</p>
+    <p class="invite-when">22 — 24 January 2027<span>The Cloudrest Retreat, Upper Shillong, Meghalaya</span></p>
+    <div class="countdown" id="countdown" data-target="2027-01-24T18:30:00+05:30" aria-label="Time left until the wedding">
+      <div><b data-unit="days">--</b><span>days</span></div>
+      <div><b data-unit="hours">--</b><span>hours</span></div>
+      <div><b data-unit="minutes">--</b><span>minutes</span></div>
+      <div><b data-unit="seconds">--</b><span>seconds</span></div>
+    </div>
+    <p class="countdown-done" id="countdown-done" hidden>The celebrations have begun!</p>
+  </section>
+
+  <section class="events" id="events" aria-labelledby="events-title">
+    <p class="section-kicker">Three days · four celebrations</p>
+    <h2 class="section-title" id="events-title">The celebrations</h2>
+    <p class="section-lede">Every celebration is at The Cloudrest Retreat, so once you arrive, you are home for the weekend.</p>
+    <div class="event-grid">
+      <article class="event" style="--accent:#e2a92a" data-start="2027-01-22T10:00:00+05:30" data-end="2027-01-22T13:00:00+05:30" data-title="Haldi · Rohan &amp; Kavya" data-place="Garden Lawn, The Cloudrest Retreat, Upper Shillong, Meghalaya">
+        <p class="event-num">01</p>
+        <h3>Haldi</h3>
+        <p class="event-when"><time datetime="2027-01-22T10:00+05:30">Friday, 22 January 2027</time><span>10:00 am – 1:00 pm</span></p>
+        <p class="event-where">Garden Lawn</p>
+        <p class="event-note">Turmeric, marigolds and a lot of laughter to start the weekend. Expect to get a little yellow!</p>
+        <p class="event-dress"><i aria-hidden="true"></i>Dress code: shades of yellow</p>
+        <div class="event-actions">
+          <a class="text-btn" data-calendar href="#">Add to Google Calendar</a>
+          <a class="text-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Upper%20Shillong%2C%20Meghalaya" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </article>
+
+      <article class="event" style="--accent:#6f9433" data-start="2027-01-22T16:00:00+05:30" data-end="2027-01-22T20:00:00+05:30" data-title="Mehendi · Rohan &amp; Kavya" data-place="The Courtyard, The Cloudrest Retreat, Upper Shillong, Meghalaya">
+        <p class="event-num">02</p>
+        <h3>Mehendi</h3>
+        <p class="event-when"><time datetime="2027-01-22T16:00+05:30">Friday, 22 January 2027</time><span>4:00 pm – 8:00 pm</span></p>
+        <p class="event-where">The Courtyard</p>
+        <p class="event-note">Henna, folk songs and chai under fairy lights, with an artist for every guest who wants a design.</p>
+        <p class="event-dress"><i aria-hidden="true"></i>Dress code: greens and florals</p>
+        <div class="event-actions">
+          <a class="text-btn" data-calendar href="#">Add to Google Calendar</a>
+          <a class="text-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Upper%20Shillong%2C%20Meghalaya" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </article>
+
+      <article class="event" style="--accent:#c2496f" data-start="2027-01-23T19:00:00+05:30" data-end="2027-01-23T23:30:00+05:30" data-title="Sangeet · Rohan &amp; Kavya" data-place="The Cloud Ballroom, The Cloudrest Retreat, Upper Shillong, Meghalaya">
+        <p class="event-num">03</p>
+        <h3>Sangeet</h3>
+        <p class="event-when"><time datetime="2027-01-23T19:00+05:30">Saturday, 23 January 2027</time><span>7:00 pm till late</span></p>
+        <p class="event-where">The Cloud Ballroom</p>
+        <p class="event-note">Both families take the stage. Dinner, dancing and a few surprises we are not allowed to tell you about.</p>
+        <p class="event-dress"><i aria-hidden="true"></i>Dress code: Indo-western glam</p>
+        <div class="event-actions">
+          <a class="text-btn" data-calendar href="#">Add to Google Calendar</a>
+          <a class="text-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Upper%20Shillong%2C%20Meghalaya" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </article>
+
+      <article class="event" style="--accent:#b8352a" data-start="2027-01-24T18:30:00+05:30" data-end="2027-01-24T23:30:00+05:30" data-title="Wedding · Rohan &amp; Kavya" data-place="Lakeside Mandap, The Cloudrest Retreat, Upper Shillong, Meghalaya">
+        <p class="event-num">04</p>
+        <h3>The Wedding</h3>
+        <p class="event-when"><time datetime="2027-01-24T18:30+05:30">Sunday, 24 January 2027</time><span>Baraat 6:30 pm · Pheras 8:00 pm</span></p>
+        <p class="event-where">Lakeside Mandap</p>
+        <p class="event-note">The baraat arrives at dusk, the pheras follow by the lake, and dinner is served under the stars.</p>
+        <p class="event-dress"><i aria-hidden="true"></i>Dress code: traditional finery</p>
+        <div class="event-actions">
+          <a class="text-btn" data-calendar href="#">Add to Google Calendar</a>
+          <a class="text-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Upper%20Shillong%2C%20Meghalaya" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </article>
+    </div>
+    <p class="events-all"><a class="btn btn-dark" id="ics-all" href="#" download="Rohan-and-Kavya-wedding.ics">Save all four dates to your calendar</a></p>
+  </section>
+
+  <section class="venue" id="venue" aria-labelledby="venue-title">
+    <p class="section-kicker">Where</p>
+    <h2 class="section-title" id="venue-title">The Cloudrest Retreat</h2>
+    <p class="section-lede">Upper Shillong, East Khasi Hills, Meghalaya</p>
+    <div class="venue-card">
+      <ul class="travel">
+        <li><b>Getting there</b>Shillong Airport is about 40 minutes away by car. From Guwahati airport it is a scenic three-hour drive; we will arrange cabs for everyone who lets us know.</li>
+        <li><b>Staying</b>Rooms for family and friends are held at the retreat from 21 to 25 January. Tell us in your RSVP and we will do the rest.</li>
+        <li><b>Weather</b>January days are sunny and the evenings are cold, around 5 °C. Bring a warm shawl or jacket for the night events.</li>
+      </ul>
+      <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Upper%20Shillong%2C%20Meghalaya" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+  </section>
+
+  <section class="rsvp" id="rsvp" aria-labelledby="rsvp-title">
+    <p class="section-kicker">Kindly reply by 31 December 2026</p>
+    <h2 class="section-title" id="rsvp-title">Will you join us?</h2>
+    <p class="section-lede">Your reply opens WhatsApp with the message ready. Just press send.</p>
+    <form class="rsvp-form" id="rsvp-form" novalidate>
+      <label class="field">Your name
+        <input name="name" autocomplete="name" required>
+      </label>
+      <fieldset class="choice">
+        <legend>Will you attend?</legend>
+        <label><input type="radio" name="attending" value="yes" checked> Joyfully accepts</label>
+        <label><input type="radio" name="attending" value="no"> Regretfully declines</label>
+      </fieldset>
+      <div class="if-attending">
+        <label class="field">Number of guests (including you)
+          <select name="guests">
+            <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+          </select>
+        </label>
+        <fieldset class="choice choice-events">
+          <legend>Which celebrations?</legend>
+          <label><input type="checkbox" name="events" value="Haldi" checked> Haldi</label>
+          <label><input type="checkbox" name="events" value="Mehendi" checked> Mehendi</label>
+          <label><input type="checkbox" name="events" value="Sangeet" checked> Sangeet</label>
+          <label><input type="checkbox" name="events" value="Wedding" checked> Wedding</label>
+        </fieldset>
+      </div>
+      <label class="field">A note for the couple (optional)
+        <textarea name="note" rows="3"></textarea>
+      </label>
+      <p class="form-error" id="rsvp-error" role="alert" hidden></p>
+      <button class="btn btn-gold" type="submit">Send RSVP on WhatsApp</button>
+    </form>
+    <div class="rsvp-thanks" id="rsvp-thanks" tabindex="-1" hidden>
+      <h3>Thank you!</h3>
+      <p>WhatsApp has opened with your reply. Press send there, and we will see you in the hills.</p>
+      <button class="text-btn" type="button" id="rsvp-again">Change my reply</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="footer-names">Rohan <span>&amp;</span> Kavya</p>
+    <p class="footer-tag">#RohanWedsKavya</p>
+    <p class="footer-small">22 — 24 January 2027 · Shillong, Meghalaya</p>
+    <button class="text-btn" type="button" id="share-btn">Share this invitation</button>
+    <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
+  </footer>
+</main>
+
+<noscript><style>
+  .film { height: auto; } .film-stage { position: relative; } .chapter { display: none; }
+  .chapter.is-opening { display: flex; opacity: 1; visibility: visible; transform: none; } .film-ui, .loader { display: none; }
+</style></noscript>
+
+<script type="application/json" id="site-data">
+{
+  "whatsapp_number": "910000000000",
+  "rsvp_message": {
+    "intro": "Hello! Here is my RSVP for Rohan & Kavya's wedding.",
+    "name": "Name",
+    "yes": "Joyfully accepts",
+    "no": "Regretfully declines",
+    "guests": "Guests",
+    "events": "Celebrations",
+    "note": "Note"
+  },
+  "rsvp_errors": {
+    "name": "Please write your name.",
+    "events": "Please choose at least one celebration."
+  },
+  "calendar_details": "Rohan & Kavya's wedding celebrations. Invitation:",
+  "share": {
+    "title": "Rohan & Kavya are getting married",
+    "text": "Rohan & Kavya are getting married on 22–24 January 2027 in Shillong. Here is our invitation:",
+    "copied": "Link copied. Paste it anywhere to share."
+  },
+  "film": {
+    "base": "film",
+    "screens_per_second": 0.5,
+    "loading": "Preparing our film…",
+    "waiting": "Loading the next moment…",
+    "failed": "The film could not load. All the details are below.",
+    "static_hint": "See the details"
+  }
+}
+</script>
+</body>
+</html>
